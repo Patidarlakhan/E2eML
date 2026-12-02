@@ -4,3 +4,12 @@ pandas
 matplotlib
 mlxtend
 requests
+plotly
+nbformat
+seaborn
+psycopg[binary]
+sqlalchemy
+bs4
+lxml
+ydata-profiling
+setuptools<81
